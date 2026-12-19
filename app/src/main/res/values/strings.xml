@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Chispa</string>
+    <string name="tagline">Talk first. Get roasted. Speak better.</string>
+    <string name="hold_to_speak">Hold to Speak</string>
+    <string name="listening">Listening…</string>
+    <string name="thinking">Sparking a roast…</string>
+    <string name="speaking">Chispa is speaking</string>
+    <string name="tap_to_stop">Tap to interrupt</string>
+    <string name="ai_offline_notice">Sample tutor mode · Live AI requires Firebase</string>
+    <string name="ai_offline_detail">Live Gemini tutoring and cloud sync are disabled because Firebase setup was declined. Chispa is running with calibrated sample responses and local Room storage.</string>
+    <string name="cd_chispa_mascot">Chispa flame mascot</string>
+    <string name="cd_open_hub">Open practice menu</string>
+    <string name="cd_open_type">Type message instead</string>
+    <string name="cd_open_history">Conversation history</string>
+    <string name="cd_play_audio">Listen to pronunciation</string>
+    <string name="cd_stop_audio">Stop audio</string>
+    <string name="cd_save_flashcard">Save to flashcards</string>
+    <string name="cd_log_memory">Save mistake to memory</string>
+    <string name="cd_navigate_back">Go back</string>
+    <string name="cd_add_item">Add item</string>
+    <string name="cd_delete_item">Delete item</string>
+    <string name="cd_switch_language">Switch study language or level</string>
+    <string name="cd_streak_badge">Current streak and XP</string>
+    <string name="cd_clear_roleplay">End role-play scenario</string>
+    <string name="cd_mic_button">Hold to speak to Chispa</string>
+    <string name="cd_send_message">Send message</string>
+    <string name="cd_roast_intensity">Roast intensity setting</string>
+</resources>
